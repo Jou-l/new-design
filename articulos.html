@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Artículos — Yesenia Escobar</title>
+  <meta name="description" content="Artículos académicos y de opinión de Yesenia Escobar sobre derecho étnico, poesía y cultura afro.">
+  <link rel="icon" type="image/png" href="./assets/icons/mariposa.png">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./css/styles.css">
+  <link rel="stylesheet" href="./css/category.css">
+</head>
+<body>
+
+  <nav id="navbar">
+    <a href="index.html" class="nav-logo">Yesenia Escobar</a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html#sobre">Sobre mí</a></li>
+      <li><a href="index.html#libros">Libros</a></li>
+      <li><a href="index.html#publicaciones">Publicaciones</a></li>
+      <li><a href="index.html#contacto">Contacto</a></li>
+    </ul>
+    <div class="hamburger" id="hamburger" onclick="toggleMenu()" aria-label="Menú">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <header class="cat-header cat-header--gold">
+    <div class="cat-header-bg">✍️</div>
+    <div class="cat-header-content">
+      <a href="index.html#publicaciones" class="cat-back">← Publicaciones & Apariciones</a>
+      <span class="cat-tag">Textos & pensamiento</span>
+      <h1 class="cat-title">Artí<em>culos</em></h1>
+      <p class="cat-subtitle">Textos académicos y de opinión sobre derecho étnico, poesía y memoria afro publicados en revistas y medios especializados.</p>
+    </div>
+  </header>
+
+  <main class="cat-main">
+    <div class="cat-grid">
+
+      <!-- CARD 1 -->
+      <article class="cat-card-wrapper fade-in">
+        <div class="cat-card-inner">
+          <div class="cat-card-front">
+            <div class="cat-card-img cat-img-3">
+              <span class="cat-card-emoji">✍️</span>
+              <span class="cat-badge">Artículo</span>
+            </div>
+            <div class="cat-card-body">
+              <time class="cat-date">Noviembre 2023</time>
+              <h2 class="cat-card-title">Derechos étnicos y palabra: la poesía como herramienta jurídica</h2>
+              <p class="cat-card-desc">Artículo académico publicado en la Revista de Derecho y Cultura de la Universidad de los Andes.</p>
+              <div class="cat-card-meta">
+                <span class="cat-source">Revista de Derecho y Cultura · Uniandes</span>
+              </div>
+              <button class="cat-flip-btn" onclick="this.closest('.cat-card-wrapper').classList.add('flipped')">
+                Leer más <span class="flip-icon">→</span>
+              </button>
+            </div>
+          </div>
+          <div class="cat-card-back">
+            <div class="cat-back-header cat-img-3">
+              <span class="cat-badge">Artículo</span>
+              <time class="cat-date">Noviembre 2023 · Uniandes</time>
+            </div>
+            <div class="cat-back-body">
+              <h2 class="cat-back-title">Derechos étnicos y palabra: la poesía como herramienta jurídica</h2>
+              <p class="cat-back-text">
+                Publicado en el número especial de la Revista de Derecho y Cultura de la Universidad de los Andes dedicado a las intersecciones entre arte y derecho, este artículo de Yesenia Escobar propone una lectura no convencional del sistema normativo colombiano.<br><br>
+                Escobar argumenta que la poesía afrolatinoamericana no es solo expresión cultural, sino un mecanismo paralelo de codificación y transmisión de derechos: "Antes de que el Estado colombiano reconociera la territorialidad colectiva de las comunidades negras, los cantos del Pacífico ya la nombraban, ya la defendían, ya la delimitaban".<br><br>
+                El artículo revisa jurisprudencia de la Corte Constitucional en materia de derechos étnicos y la pone en diálogo con textos poéticos de Candelario Obeso, Mary Grueso Romero y la propia Escobar, demostrando que la palabra poética antecede y en ocasiones supera al lenguaje jurídico en su capacidad de proteger la vida de las comunidades.<br><br>
+                El texto fue reseñado en cuatro universidades latinoamericanas y forma parte del syllabus de varios cursos de Derecho y Literatura en Colombia, Argentina y México.
+              </p>
+              <button class="cat-flip-back-btn" onclick="this.closest('.cat-card-wrapper').classList.remove('flipped')">← Volver</button>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- CARD 2 -->
+      <article class="cat-card-wrapper fade-in">
+        <div class="cat-card-inner">
+          <div class="cat-card-front">
+            <div class="cat-card-img cat-img-1">
+              <span class="cat-card-emoji">📜</span>
+              <span class="cat-badge">Artículo</span>
+            </div>
+            <div class="cat-card-body">
+              <time class="cat-date">Julio 2023</time>
+              <h2 class="cat-card-title">Territorios que hablan: narrativa afro y consulta previa</h2>
+              <p class="cat-card-desc">Reflexión sobre la relación entre el territorio, el relato oral y los mecanismos jurídicos de protección étnica.</p>
+              <div class="cat-card-meta">
+                <span class="cat-source">Revista Número · Colombia</span>
+              </div>
+              <button class="cat-flip-btn" onclick="this.closest('.cat-card-wrapper').classList.add('flipped')">
+                Leer más <span class="flip-icon">→</span>
+              </button>
+            </div>
+          </div>
+          <div class="cat-card-back">
+            <div class="cat-back-header cat-img-1">
+              <span class="cat-badge">Artículo</span>
+              <time class="cat-date">Julio 2023 · Revista Número</time>
+            </div>
+            <div class="cat-back-body">
+              <h2 class="cat-back-title">Territorios que hablan: narrativa afro y consulta previa</h2>
+              <p class="cat-back-text">
+                En este ensayo publicado en la Revista Número, Yesenia Escobar conecta el derecho a la consulta previa, libre e informada —consagrado en el Convenio 169 de la OIT— con la tradición de narrar el territorio en las comunidades afrocolombianas.<br><br>
+                "El relato oral no es folklore: es cartografía. Cuando una comunidad cuenta cómo llegaron al río, cómo nombraron los árboles, cómo enterraron a sus muertos, está ejerciendo soberanía territorial. Negarle la consulta previa a esa comunidad no es solo una violación jurídica: es borrar esa cartografía viviente", escribe Escobar.<br><br>
+                El artículo analiza tres casos concretos de comunidades del Pacífico colombiano que enfrentaron proyectos de infraestructura sin consulta previa, y examina cómo el acervo narrativo local fue utilizado como prueba en los procesos judiciales ante la Corte Constitucional.<br><br>
+                El ensayo fue citado en la sentencia T-415 de 2024 como referencia académica en la discusión sobre los alcances del derecho a la consulta previa en territorios de comunidades negras.
+              </p>
+              <button class="cat-flip-back-btn" onclick="this.closest('.cat-card-wrapper').classList.remove('flipped')">← Volver</button>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- CARD 3 -->
+      <article class="cat-card-wrapper fade-in">
+        <div class="cat-card-inner">
+          <div class="cat-card-front">
+            <div class="cat-card-img cat-img-2">
+              <span class="cat-card-emoji">🖊️</span>
+              <span class="cat-badge">Artículo</span>
+            </div>
+            <div class="cat-card-body">
+              <time class="cat-date">Febrero 2023</time>
+              <h2 class="cat-card-title">La voz femenina en la poesía afrocolombiana contemporánea</h2>
+              <p class="cat-card-desc">Ensayo crítico sobre las escritoras negras colombianas y las apuestas estéticas que renuevan la tradición poética.</p>
+              <div class="cat-card-meta">
+                <span class="cat-source">Boletín Cultural · Banco de la República</span>
+              </div>
+              <button class="cat-flip-btn" onclick="this.closest('.cat-card-wrapper').classList.add('flipped')">
+                Leer más <span class="flip-icon">→</span>
+              </button>
+            </div>
+          </div>
+          <div class="cat-card-back">
+            <div class="cat-back-header cat-img-2">
+              <span class="cat-badge">Artículo</span>
+              <time class="cat-date">Febrero 2023 · Banco de la República</time>
+            </div>
+            <div class="cat-back-body">
+              <h2 class="cat-back-title">La voz femenina en la poesía afrocolombiana contemporánea</h2>
+              <p class="cat-back-text">
+                El Boletín Cultural y Bibliográfico del Banco de la República publicó este ensayo de largo aliento en el que Yesenia Escobar traza un panorama de las escritoras negras colombianas nacidas entre 1970 y 1995.<br><br>
+                El texto revisa las obras de quince poetas afrocolombianas, analiza sus estrategias formales y temáticas, y argumenta que este corpus constituye una de las renovaciones más significativas de la poesía colombiana de las últimas décadas, aun cuando permanece casi invisible para los grandes medios literarios nacionales.<br><br>
+                "Mientras los premios nacionales de poesía siguen premiando las mismas voces, las escritoras negras están construyendo un canon paralelo, más vivo, más urgente y más colombiano que cualquier antología oficial", sostiene Escobar en el ensayo.<br><br>
+                El artículo fue seleccionado por el Ministerio de Cultura como lectura obligatoria en los talleres de formación de mediadores de lectura para el programa Leer es mi Cuento, y ha sido reproducido con autorización en más de veinte portales culturales del continente.
+              </p>
+              <button class="cat-flip-back-btn" onclick="this.closest('.cat-card-wrapper').classList.remove('flipped')">← Volver</button>
+            </div>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </main>
+
+  <footer>
+    <div>
+      <div class="footer-name">Yesenia Escobar</div>
+      <div class="footer-copy" style="margin-top:0.4rem;">© 2026 · Escritora · Poeta · Abogada</div>
+    </div>
+    <ul class="footer-links">
+      <li><a href="index.html#sobre">Sobre mí</a></li>
+      <li><a href="index.html#libros">Libros</a></li>
+      <li><a href="index.html#publicaciones">Publicaciones</a></li>
+      <li><a href="index.html#contacto">Contacto</a></li>
+    </ul>
+  </footer>
+
+  <script src="./js/appElements.js" defer></script>
+</body>
+</html>

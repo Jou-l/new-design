@@ -1,0 +1,532 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Yesenia Escobar — Escritora · Poeta · Abogada</title>
+  <link rel="icon" type="image/png" href="./assets/icons/mariposa.png">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="./css/styles.css">
+  <script src="./js/appElements.js" defer></script>
+</head>
+
+<body>
+
+  <!-- NAV -->
+  <nav id="navbar">
+    <a href="#inicio" class="nav-logo">Yesenia Escobar</a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#sobre">Sobre mí</a></li>
+      <li><a href="#libros">Libros</a></li>
+      <li><a href="#publicaciones">Publicaciones</a></li>
+      <li><a href="#contacto">Contacto</a></li>
+    </ul>
+    <div class="hamburger" id="hamburger" onclick="toggleMenu()" aria-label="Menú">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section id="inicio">
+    <div class="hero-bg-text">VOCES</div>
+    <div class="hero-left">
+      <span class="hero-tag">Escritora · Poeta · Abogada</span>
+      <h1 class="hero-name">Yesenia<br><em>Escobar</em></h1>
+      <p class="hero-subtitle">Voz de la cultura afro · Defensora de derechos · Tejedora de palabras</p>
+      <p class="hero-bio">
+        Escritora, poeta y abogada colombiana comprometida con la visibilización de la cultura, la historia y la
+        identidad afrodescendiente a través de la literatura, el derecho y la palabra.
+      </p>
+      <div class="hero-ctas">
+        <a href="#libros" class="btn-primary">Ver mis libros</a>
+        <a href="#contacto" class="btn-outline">Contáctame</a>
+      </div>
+    </div>
+    <div class="hero-right">
+      <div class="hero-photo-frame">
+        <div class="hero-photo-bg"></div>
+        <div class="hero-photo-accent"></div>
+        <div class="hero-photo" id="heroPhoto">
+          <!-- Reemplaza el div de abajo por: <img src="tu-foto.jpg" alt="Yesenia Escobar"> -->
+          <!-- <div class="photo-placeholder">Y</div>-->
+          <img src="./assets/img/imghero.png" alt="Yesenia Escobar">
+        </div>
+      </div>
+      <div class="hero-stats">
+        <div class="stat">
+          <div class="stat-num">5+</div>
+          <div class="stat-label">Libros publicados</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num">15+</div>
+          <div class="stat-label">Años de trayectoria</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SOBRE MÍ -->
+  <section id="sobre">
+    <div class="section-header fade-in">
+      <div class="section-tag">Conóceme</div>
+      <h2 class="section-title">Sobre <em>mí</em></h2>
+    </div>
+    <div class="sobre-grid">
+      <div class="sobre-text fade-in">
+        <p>
+          Soy Yesenia Escobar, escritora, poeta y abogada con más de quince años dedicados a construir puentes entre el
+          derecho, la literatura y la memoria colectiva del pueblo afrodescendiente.
+        </p>
+        <p>
+          Mi obra nace de la tierra, de las historias que me contaron mis ancestras y del fuego de la resistencia.
+          Escribo porque creer en la palabra es creer en la libertad. Porque el lenguaje es también un territorio que se
+          defiende.
+        </p>
+        <p>
+          Como abogada, he acompañado comunidades en la defensa de sus derechos territoriales y culturales. Como
+          escritora, llevo esas luchas a la página. Como poeta, las devuelvo al cuerpo.
+        </p>
+        <div class="sobre-quote">
+          <blockquote>""Un pájaro no canta porque tenga una respuesta, canta porque tiene una canción"
+          </blockquote>
+        </div>
+      </div>
+      <div class="sobre-right fade-in">
+        <div class="skills-block">
+          <div class="skills-label">Áreas de trabajo</div>
+          <div class="skills-tags">
+            <span class="skill-tag">Literatura afrodescendiente</span>
+            <span class="skill-tag">Poesía</span>
+            <span class="skill-tag">Derecho étnico</span>
+            <span class="skill-tag">Derechos humanos</span>
+            <span class="skill-tag">Memoria y territorio</span>
+            <span class="skill-tag">Narrativa testimonial</span>
+            <span class="skill-tag">Gestión cultural</span>
+            <span class="skill-tag">Talleres literarios</span>
+            <span class="skill-tag">Conferencias</span>
+          </div>
+        </div>
+        <div class="estudios">
+          <div class="skills-label" style="margin-bottom:1.5rem;">Formación</div>
+          <div class="estudio-item">
+            <div class="estudio-year">Derecho</div>
+            <div class="estudio-degree">Licenciatura en Derecho</div>
+            <div class="estudio-inst">Universidad del Valle · Colombia</div>
+          </div>
+          <div class="estudio-item">
+            <div class="estudio-year">Especialización</div>
+            <div class="estudio-degree">Especialización en Derechos Étnicos y Territoriales</div>
+            <div class="estudio-inst">Universidad Nacional de Colombia</div>
+          </div>
+          <div class="estudio-item">
+            <div class="estudio-year">Literatura</div>
+            <div class="estudio-degree">Diplomado en Escritura Creativa</div>
+            <div class="estudio-inst">Casa de la Literatura Peruana</div>
+          </div>
+          <div class="estudio-item">
+            <div class="estudio-year">Posgrado</div>
+            <div class="estudio-degree">Maestría en Estudios Culturales Afrolatinoamericanos</div>
+            <div class="estudio-inst">FLACSO · Sede Ecuador</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LIBROS -->
+  <section id="libros">
+    <div class="section-header fade-in">
+      <div class="section-tag">Bibliografía</div>
+      <h2 class="section-title">Mis <em>libros</em></h2>
+    </div>
+    <div class="libros-grid">
+
+      <!-- Libro 1 -->
+      <div class="libro-flip fade-in">
+        <div class="libro-flip-inner">
+          <!-- Frente -->
+          <div class="libro-flip-front">
+            <div class="libro-cover" onclick="this.closest('.libro-flip').classList.add('flipped')">
+              <div class="libro-cover-img libro-cover-1"></div>
+              <div class="libro-cover-overlay">
+                <div class="libro-title-cover">Raíces del Fuego</div>
+                <div class="libro-year-cover">2022</div>
+              </div>
+            </div>
+            <div class="libro-meta">
+              <div class="libro-genre">Poesía</div>
+              <p class="libro-desc">Un recorrido poético por la memoria ancestral, el cuerpo y la resistencia del pueblo afrodescendiente.</p>
+            </div>
+          </div>
+          <!-- Reverso -->
+          <div class="libro-flip-back">
+            <div class="libro-back-header libro-cover-1">
+              <span class="libro-back-year">2022</span>
+              <span class="libro-back-genre">Poesía</span>
+            </div>
+            <div class="libro-back-body">
+              <h3 class="libro-back-title">Raíces del Fuego</h3>
+              <p class="libro-back-sinopsis">
+                "Raíces del Fuego" es el poemario más ambicioso de Yesenia Escobar. A través de cuarenta y dos poemas, la voz poética transita entre el río y la ciudad, entre la norma jurídica y el canto, construyendo un archivo emocional de la diáspora afrodescendiente en Colombia.<br><br>
+                El libro explora el cuerpo negro como territorio, la memoria como forma de resistencia y el lenguaje como acto político. Publicado en 2022 y galardonado con el Premio de Poesía Afrolatinoamericana, fue distribuido en doce países y presentado en la Feria del Libro de Bogotá.
+              </p>
+              <button class="libro-flip-back-btn" onclick="this.closest('.libro-flip').classList.remove('flipped')">← Volver</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Libro 2 -->
+      <div class="libro-flip fade-in">
+        <div class="libro-flip-inner">
+          <div class="libro-flip-front">
+            <div class="libro-cover" onclick="this.closest('.libro-flip').classList.add('flipped')">
+              <div class="libro-cover-img libro-cover-2"></div>
+              <div class="libro-cover-overlay">
+                <div class="libro-title-cover">La Orilla que nos Nombra</div>
+                <div class="libro-year-cover">2020</div>
+              </div>
+            </div>
+            <div class="libro-meta">
+              <div class="libro-genre">Novela</div>
+              <p class="libro-desc">Una historia de identidad, territorio y herencia cultural a orillas del río Atrato.</p>
+            </div>
+          </div>
+          <div class="libro-flip-back">
+            <div class="libro-back-header libro-cover-2">
+              <span class="libro-back-year">2020</span>
+              <span class="libro-back-genre">Novela</span>
+            </div>
+            <div class="libro-back-body">
+              <h3 class="libro-back-title">La Orilla que nos Nombra</h3>
+              <p class="libro-back-sinopsis">
+                Primera novela de Yesenia Escobar. Ambientada en una comunidad afro a orillas del Atrato, narra la historia de Amara, una joven abogada que regresa a su pueblo natal para defender el territorio de su familia ante un proyecto minero ilegal.<br><br>
+                La novela entrelaza el litigio jurídico con la memoria oral de la comunidad, los relatos de las abuelas y la geografía del río, mostrando cómo el derecho y la narrativa se necesitan para defender la vida. Una lectura sobre pertenencia, herida y raíz.
+              </p>
+              <button class="libro-flip-back-btn" onclick="this.closest('.libro-flip').classList.remove('flipped')">← Volver</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Libro 3 -->
+      <div class="libro-flip fade-in">
+        <div class="libro-flip-inner">
+          <div class="libro-flip-front">
+            <div class="libro-cover" onclick="this.closest('.libro-flip').classList.add('flipped')">
+              <div class="libro-cover-img libro-cover-3"></div>
+              <div class="libro-cover-overlay">
+                <div class="libro-title-cover">Voces del Pacífico</div>
+                <div class="libro-year-cover">2018</div>
+              </div>
+            </div>
+            <div class="libro-meta">
+              <div class="libro-genre">Antología</div>
+              <p class="libro-desc">Antología de voces literarias afrocolombianas del litoral Pacífico. Compilación y prólogo.</p>
+            </div>
+          </div>
+          <div class="libro-flip-back">
+            <div class="libro-back-header libro-cover-3">
+              <span class="libro-back-year">2018</span>
+              <span class="libro-back-genre">Antología</span>
+            </div>
+            <div class="libro-back-body">
+              <h3 class="libro-back-title">Voces del Pacífico</h3>
+              <p class="libro-back-sinopsis">
+                Compilación y prologada por Yesenia Escobar, esta antología reúne a treinta y un escritores y escritoras afrocolombianas del litoral Pacífico, muchos de ellos inéditos hasta entonces.<br><br>
+                El libro fue concebido como un acto de justicia literaria: visibilizar voces que el mercado editorial colombiano ignoraba sistemáticamente. Incluye poesía, cuentos, crónicas y canciones, con notas biográficas de cada autor. El prólogo de Escobar es ya un texto de referencia en los estudios de literatura afrocolombiana.
+              </p>
+              <button class="libro-flip-back-btn" onclick="this.closest('.libro-flip').classList.remove('flipped')">← Volver</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Libro 4 -->
+      <div class="libro-flip fade-in">
+        <div class="libro-flip-inner">
+          <div class="libro-flip-front">
+            <div class="libro-cover" onclick="this.closest('.libro-flip').classList.add('flipped')">
+              <div class="libro-cover-img libro-cover-4"></div>
+              <div class="libro-cover-overlay">
+                <div class="libro-title-cover">Tierra Negra</div>
+                <div class="libro-year-cover">2015</div>
+              </div>
+            </div>
+            <div class="libro-meta">
+              <div class="libro-genre">Ensayo literario</div>
+              <p class="libro-desc">Reflexiones sobre cultura, derecho y literatura en el contexto de las comunidades afrodescendientes de Colombia.</p>
+            </div>
+          </div>
+          <div class="libro-flip-back">
+            <div class="libro-back-header libro-cover-4">
+              <span class="libro-back-year">2015</span>
+              <span class="libro-back-genre">Ensayo literario</span>
+            </div>
+            <div class="libro-back-body">
+              <h3 class="libro-back-title">Tierra Negra</h3>
+              <p class="libro-back-sinopsis">
+                "Tierra Negra" es el primer libro de ensayos de Yesenia Escobar. En sus páginas, la autora analiza la relación entre la identidad afrodescendiente, el derecho colombiano y la producción literaria, trazando un mapa intelectual de la cultura negra en Colombia.<br><br>
+                Los ensayos abordan temas como la educación étnica, el racismo institucional, la consulta previa y la presencia de lo afro en la literatura nacional, con una escritura que mezcla el rigor académico con la temperatura de la crónica.
+              </p>
+              <button class="libro-flip-back-btn" onclick="this.closest('.libro-flip').classList.remove('flipped')">← Volver</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Libro 5 -->
+      <div class="libro-flip fade-in">
+        <div class="libro-flip-inner">
+          <div class="libro-flip-front">
+            <div class="libro-cover" onclick="this.closest('.libro-flip').classList.add('flipped')">
+              <div class="libro-cover-img" style="background: linear-gradient(135deg, #C9A84C, #8B3F18);"></div>
+              <div class="libro-cover-overlay">
+                <div class="libro-title-cover">El Canto y la Ley</div>
+                <div class="libro-year-cover">2012</div>
+              </div>
+            </div>
+            <div class="libro-meta">
+              <div class="libro-genre">Poesía · Derecho</div>
+              <p class="libro-desc">Primer poemario publicado. Un diálogo entre la norma jurídica y la voz poética de las comunidades negras.</p>
+            </div>
+          </div>
+          <div class="libro-flip-back">
+            <div class="libro-back-header" style="background: linear-gradient(135deg, #C9A84C, #8B3F18);">
+              <span class="libro-back-year">2012</span>
+              <span class="libro-back-genre">Poesía · Derecho</span>
+            </div>
+            <div class="libro-back-body">
+              <h3 class="libro-back-title">El Canto y la Ley</h3>
+              <p class="libro-back-sinopsis">
+                Primer poemario de Yesenia Escobar, publicado cuando tenía veintiséis años. Nació de una pregunta que le hizo su profesora de derecho constitucional: "¿Por qué escribes poesía si estudias leyes?"<br><br>
+                La respuesta fue este libro: cuarenta poemas en los que la norma jurídica y el canto popular se interrogan mutuamente. Algunos poemas están escritos en forma de artículos de ley; otros imitan la estructura de sentencias judiciales. Un debut deslumbrante que fue reeditado en 2019 por la editorial Común Presencia.
+              </p>
+              <button class="libro-flip-back-btn" onclick="this.closest('.libro-flip').classList.remove('flipped')">← Volver</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- PUBLICACIONES -->
+  <section id="publicaciones">
+    <div class="section-header fade-in">
+      <div class="section-tag">Actividad reciente</div>
+      <h2 class="section-title">Publicaciones & <em>Apariciones</em></h2>
+    </div>
+    <div class="pub-filters fade-in">
+      <button class="pub-filter active" onclick="filterPub('all', this)">Todos</button>
+      <a href="entrevistas.html" class="pub-filter">Entrevistas</a>
+      <a href="presentaciones.html" class="pub-filter">Presentaciones</a>
+      <a href="articulos.html" class="pub-filter">Artículos</a>
+      <a href="eventos.html" class="pub-filter">Eventos</a>
+    </div>
+    <div class="pub-grid" id="pubGrid">
+      <div class="pub-card fade-in" data-cat="entrevista">
+        <div class="pub-thumb">
+          <div class="pub-thumb-bg pub-thumb-bg-1">🎙️</div>
+          <span class="pub-badge">Entrevista</span>
+        </div>
+        <div class="pub-body">
+          <div class="pub-date">Marzo 2024</div>
+          <h3 class="pub-title">"La literatura afro no es un género, es una necesidad histórica"</h3>
+          <p class="pub-desc">Entrevista con El Espectador sobre el papel de la escritura en la lucha por los derechos
+            de las comunidades negras.</p>
+          <a href="entrevistas.html" class="pub-link">Leer entrevista →</a>
+        </div>
+      </div>
+      <div class="pub-card fade-in" data-cat="presentacion">
+        <div class="pub-thumb">
+          <div class="pub-thumb-bg pub-thumb-bg-2">📚</div>
+          <span class="pub-badge">Presentación</span>
+        </div>
+        <div class="pub-body">
+          <div class="pub-date">Enero 2024</div>
+          <h3 class="pub-title">Lanzamiento de "Raíces del Fuego" — Feria del Libro de Bogotá</h3>
+          <p class="pub-desc">Presentación oficial del más reciente poemario en el Pabellón de Literaturas
+            Afrolatinoamericanas.</p>
+          <a href="presentaciones.html" class="pub-link">Ver detalles →</a>
+        </div>
+      </div>
+      <div class="pub-card fade-in" data-cat="articulo">
+        <div class="pub-thumb">
+          <div class="pub-thumb-bg pub-thumb-bg-3">✍️</div>
+          <span class="pub-badge">Artículo</span>
+        </div>
+        <div class="pub-body">
+          <div class="pub-date">Noviembre 2023</div>
+          <h3 class="pub-title">Derechos étnicos y palabra: la poesía como herramienta jurídica</h3>
+          <p class="pub-desc">Artículo académico publicado en la Revista de Derecho y Cultura de la Universidad de los
+            Andes.</p>
+          <a href="articulos.html" class="pub-link">Leer artículo →</a>
+        </div>
+      </div>
+      <div class="pub-card fade-in" data-cat="evento">
+        <div class="pub-thumb">
+          <div class="pub-thumb-bg pub-thumb-bg-1">🌍</div>
+          <span class="pub-badge">Evento</span>
+        </div>
+        <div class="pub-body">
+          <div class="pub-date">Octubre 2023</div>
+          <h3 class="pub-title">Congreso Internacional de Literatura Afrolatinoamericana — Lima, Perú</h3>
+          <p class="pub-desc">Ponencia magistral sobre memoria, territorio y narrativa afro en el siglo XXI.</p>
+          <a href="eventos.html" class="pub-link">Ver programa →</a>
+        </div>
+      </div>
+      <div class="pub-card fade-in" data-cat="entrevista">
+        <div class="pub-thumb">
+          <div class="pub-thumb-bg pub-thumb-bg-2">📺</div>
+          <span class="pub-badge">Entrevista</span>
+        </div>
+        <div class="pub-body">
+          <div class="pub-date">Agosto 2023</div>
+          <h3 class="pub-title">Entrevista en Canal Capital — Programa Voces Diversas</h3>
+          <p class="pub-desc">Conversación sobre identidad afro, escritura femenina y el rol del derecho en la cultura.
+          </p>
+          <a href="entrevistas.html" class="pub-link">Ver programa →</a>
+        </div>
+      </div>
+      <div class="pub-card fade-in" data-cat="presentacion">
+        <div class="pub-thumb">
+          <div class="pub-thumb-bg pub-thumb-bg-3">🎭</div>
+          <span class="pub-badge">Presentación</span>
+        </div>
+        <div class="pub-body">
+          <div class="pub-date">Mayo 2023</div>
+          <h3 class="pub-title">Recital de poesía — Día de la Afrocolombianidad</h3>
+          <p class="pub-desc">Lectura poética y conversatorio en el Teatro Colón de Bogotá, en conmemoración del 21 de
+            mayo.</p>
+          <a href="presentaciones.html" class="pub-link">Ver más →</a>
+        </div>
+      </div>
+      <div class="pub-card fade-in" data-cat="evento">
+        <div class="pub-thumb">
+          <div class="pub-thumb-bg pub-thumb-bg-1">🏛️</div>
+          <span class="pub-badge">Evento</span>
+        </div>
+        <div class="pub-body">
+          <div class="pub-date">Abril 2023</div>
+          <h3 class="pub-title">Foro Nacional de Derechos Étnicos — Ministerio de Justicia</h3>
+          <p class="pub-desc">Participación como panelista en el foro sobre derechos de comunidades afrocolombianas organizado por el Ministerio de Justicia.</p>
+          <a href="eventos.html" class="pub-link">Ver más →</a>
+        </div>
+      </div>
+      <div class="pub-card fade-in" data-cat="evento">
+        <div class="pub-thumb">
+          <div class="pub-thumb-bg pub-thumb-bg-2">🤝</div>
+          <span class="pub-badge">Evento</span>
+        </div>
+        <div class="pub-body">
+          <div class="pub-date">Noviembre 2022</div>
+          <h3 class="pub-title">Encuentro de Escritoras Negras de América Latina — Cali</h3>
+          <p class="pub-desc">Coordinadora del encuentro que reunió a escritoras afrolatinoamericanas de 8 países y resultó en la antología "Diáspora en flor".</p>
+          <a href="eventos.html" class="pub-link">Ver más →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACTO -->
+  <section id="contacto">
+    <div class="section-header fade-in">
+      <div class="section-tag">Escríbeme</div>
+      <h2 class="section-title">Hablemos<br><em>juntos</em></h2>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-info fade-in">
+        <p>
+          Si quieres invitarme a un evento, entrevista, conferencia, taller o tienes una propuesta de trabajo, escríbeme
+          con gusto. Estoy disponible para colaboraciones culturales, jurídicas y literarias.
+        </p>
+        <div class="contact-methods">
+          <a href="mailto:lopezjess222@gmail.com" class="contact-method">
+            <div class="contact-icon" style="display: flex; align-items: center; justify-content: center;">
+              <img src="./assets/icons/correo.png" alt="Email" style="width: 28px; height: 28px; object-fit: contain;">
+            </div>
+            <div>
+              <div class="contact-method-label">Correo electrónico</div>
+              <div class="contact-method-value">lopezjess222@gmail.com</div>
+            </div>
+          </a>
+          <a href="https://wa.me/12677525570" target="_blank" class="contact-method">
+            <div class="contact-icon" style="display: flex; align-items: center; justify-content: center;">
+              <img src="./assets/icons/whatsapp.png" alt="WhatsApp" style="width: 28px; height: 28px; object-fit: contain;">
+            </div>
+            <div>
+              <div class="contact-method-label">WhatsApp</div>
+              <div class="contact-method-value">+1 (267)752-5570</div>
+            </div>
+          </a>
+          <a href="https://instagram.com/yesi_poeta" target="_blank" class="contact-method">
+            <div class="contact-icon" style="display: flex; align-items: center; justify-content: center;">
+              <img src="./assets/icons/instagram.png" alt="Instagram" style="width: 28px; height: 28px; object-fit: contain;">
+            </div>
+            <div>
+              <div class="contact-method-label">Instagram</div>
+              <div class="contact-method-value">@yesi_poeta</div>
+            </div>
+          </a>
+        </div>
+      </div>
+      <div class="fade-in">
+        <form class="contact-form" onsubmit="handleForm(event)">
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label">Nombre</label>
+              <input type="text" class="form-input" name="nombre" placeholder="Tu nombre" required>
+            </div>
+            <div class="form-group">
+              <label class="form-label">Correo</label>
+              <input type="email" class="form-input" name="email" placeholder="tu@correo.com" required>
+            </div>
+          </div>
+          <div class="form-group">
+            <label class="form-label">Tipo de contacto</label>
+            <select class="form-select form-input" name="tipo_contacto">
+              <option value="">Selecciona una opción</option>
+              <option>Invitación a evento</option>
+              <option>Propuesta de trabajo</option>
+              <option>Entrevista o medios</option>
+              <option>Taller o conferencia</option>
+              <option>Colaboración literaria</option>
+              <option>Asesoría jurídica</option>
+              <option>Otro</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label class="form-label">Mensaje</label>
+            <textarea class="form-textarea" name="mensaje" placeholder="Cuéntame sobre tu propuesta o pregunta..." required></textarea>
+          </div>
+          <button type="submit" class="btn-submit">Enviar mensaje</button>
+          <div class="form-success" id="formSuccess">
+            ✨ ¡Mensaje recibido! Te responderé a la brevedad. Gracias por escribirme.
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div>
+      <div class="footer-name">Yesenia Escobar</div>
+      <div class="footer-copy" style="margin-top:0.4rem;">© 2026 · Escritora · Poeta · Abogada</div>
+    </div>
+    <ul class="footer-links">
+      <li><a href="#sobre">Sobre mí</a></li>
+      <li><a href="#libros">Libros</a></li>
+      <li><a href="#publicaciones">Publicaciones</a></li>
+      <li style="display: flex; align-items: center; gap: 8px;">
+        <a href="#contacto">Contacto</a>
+      </li>
+    </ul>
+  </footer>
+</body>
+
+</html>

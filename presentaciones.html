@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Presentaciones — Yesenia Escobar</title>
+  <meta name="description" content="Presentaciones y recitales de Yesenia Escobar, escritora, poeta y abogada colombiana.">
+  <link rel="icon" type="image/png" href="./assets/icons/mariposa.png">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./css/styles.css">
+  <link rel="stylesheet" href="./css/category.css">
+</head>
+<body>
+
+  <nav id="navbar">
+    <a href="index.html" class="nav-logo">Yesenia Escobar</a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html#sobre">Sobre mí</a></li>
+      <li><a href="index.html#libros">Libros</a></li>
+      <li><a href="index.html#publicaciones">Publicaciones</a></li>
+      <li><a href="index.html#contacto">Contacto</a></li>
+    </ul>
+    <div class="hamburger" id="hamburger" onclick="toggleMenu()" aria-label="Menú">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <header class="cat-header cat-header--dark">
+    <div class="cat-header-bg">📚</div>
+    <div class="cat-header-content">
+      <a href="index.html#publicaciones" class="cat-back">← Publicaciones & Apariciones</a>
+      <span class="cat-tag">Escenarios & recitales</span>
+      <h1 class="cat-title">Presenta<em>ciones</em></h1>
+      <p class="cat-subtitle">Lanzamientos de libros, recitales poéticos y encuentros literarios en Colombia y el exterior.</p>
+    </div>
+  </header>
+
+  <main class="cat-main">
+    <div class="cat-grid">
+
+      <!-- CARD 1 -->
+      <article class="cat-card-wrapper fade-in">
+        <div class="cat-card-inner">
+          <div class="cat-card-front">
+            <div class="cat-card-img cat-img-2">
+              <span class="cat-card-emoji">📚</span>
+              <span class="cat-badge">Presentación</span>
+            </div>
+            <div class="cat-card-body">
+              <time class="cat-date">Enero 2024</time>
+              <h2 class="cat-card-title">Lanzamiento de "Raíces del Fuego" — Feria del Libro de Bogotá</h2>
+              <p class="cat-card-desc">Presentación oficial del más reciente poemario en el Pabellón de Literaturas Afrolatinoamericanas.</p>
+              <div class="cat-card-meta">
+                <span class="cat-source">Feria Internacional del Libro · Bogotá</span>
+              </div>
+              <button class="cat-flip-btn" onclick="this.closest('.cat-card-wrapper').classList.add('flipped')">
+                Leer más <span class="flip-icon">→</span>
+              </button>
+            </div>
+          </div>
+          <div class="cat-card-back">
+            <div class="cat-back-header cat-img-2">
+              <span class="cat-badge">Presentación</span>
+              <time class="cat-date">Enero 2024 · FILBO</time>
+            </div>
+            <div class="cat-back-body">
+              <h2 class="cat-back-title">Lanzamiento de "Raíces del Fuego" — Feria del Libro de Bogotá</h2>
+              <p class="cat-back-text">
+                El Pabellón de Literaturas Afrolatinoamericanas de la Feria Internacional del Libro de Bogotá fue el escenario elegido para el lanzamiento de "Raíces del Fuego", el más reciente poemario de Yesenia Escobar.<br><br>
+                Ante un auditorio de más de doscientas personas, Escobar leyó fragmentos del libro en los que la voz poética transita entre el río, el monte y los cuerpos que los habitan. La presentación incluyó un conversatorio con la crítica literaria Patricia Borrero y la musicóloga Rosa Mina, quienes dialogaron con la autora sobre las influencias orales y jurídicas de su escritura.<br><br>
+                "Este libro lo escribí en los márgenes de mis expedientes. Entre caso y caso, entre denuncia y denuncia. Por eso cada poema tiene la urgencia de quien sabe que el tiempo puede no alcanzar", confesó Escobar durante el evento.<br><br>
+                "Raíces del Fuego" fue distribuido en más de doce países y recibió el Premio de Poesía Afrolatinoamericana otorgado por la red de escritores VOCES en octubre de 2024. La presentación puede verse completa en el canal oficial de la Feria del Libro.
+              </p>
+              <button class="cat-flip-back-btn" onclick="this.closest('.cat-card-wrapper').classList.remove('flipped')">← Volver</button>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- CARD 2 -->
+      <article class="cat-card-wrapper fade-in">
+        <div class="cat-card-inner">
+          <div class="cat-card-front">
+            <div class="cat-card-img cat-img-1">
+              <span class="cat-card-emoji">🎭</span>
+              <span class="cat-badge">Presentación</span>
+            </div>
+            <div class="cat-card-body">
+              <time class="cat-date">Mayo 2023</time>
+              <h2 class="cat-card-title">Recital de poesía — Día de la Afrocolombianidad</h2>
+              <p class="cat-card-desc">Lectura poética y conversatorio en el Teatro Colón de Bogotá, en conmemoración del 21 de mayo.</p>
+              <div class="cat-card-meta">
+                <span class="cat-source">Teatro Colón · Bogotá</span>
+              </div>
+              <button class="cat-flip-btn" onclick="this.closest('.cat-card-wrapper').classList.add('flipped')">
+                Leer más <span class="flip-icon">→</span>
+              </button>
+            </div>
+          </div>
+          <div class="cat-card-back">
+            <div class="cat-back-header cat-img-1">
+              <span class="cat-badge">Presentación</span>
+              <time class="cat-date">Mayo 2023 · Teatro Colón</time>
+            </div>
+            <div class="cat-back-body">
+              <h2 class="cat-back-title">Recital de poesía — Día de la Afrocolombianidad</h2>
+              <p class="cat-back-text">
+                El 21 de mayo de 2023, el Teatro Colón de Bogotá abrió sus puertas para celebrar el Día de la Afrocolombianidad con un recital de poesía que reunió a seis escritoras negras de distintas regiones del país, bajo la coordinación de Yesenia Escobar.<br><br>
+                La noche arrancó con la lectura de poemas inéditos de Escobar, seguida por un conversatorio en el que las participantes debatieron sobre el papel de la memoria colectiva en la construcción de una literatura afro contemporánea.<br><br>
+                "Esta noche no estamos celebrando. Estamos recordando. Y recordar es un acto de resistencia", proclamó Escobar al abrir el evento frente a un teatro completamente lleno, con asistentes de pie en los pasillos.<br><br>
+                El evento fue transmitido en vivo por el canal de YouTube del Ministerio de Cultura y acumuló más de 45 mil reproducciones. La grabación del recital completo está disponible en los archivos del Ministerio de Cultura de Colombia.
+              </p>
+              <button class="cat-flip-back-btn" onclick="this.closest('.cat-card-wrapper').classList.remove('flipped')">← Volver</button>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- CARD 3 -->
+      <article class="cat-card-wrapper fade-in">
+        <div class="cat-card-inner">
+          <div class="cat-card-front">
+            <div class="cat-card-img cat-img-3">
+              <span class="cat-card-emoji">🌿</span>
+              <span class="cat-badge">Presentación</span>
+            </div>
+            <div class="cat-card-body">
+              <time class="cat-date">Septiembre 2022</time>
+              <h2 class="cat-card-title">Taller de escritura afro — Casa de la Cultura del Pacífico</h2>
+              <p class="cat-card-desc">Sesión de escritura creativa con jóvenes escritores del Pacífico colombiano.</p>
+              <div class="cat-card-meta">
+                <span class="cat-source">Casa de la Cultura del Pacífico · Cali</span>
+              </div>
+              <button class="cat-flip-btn" onclick="this.closest('.cat-card-wrapper').classList.add('flipped')">
+                Leer más <span class="flip-icon">→</span>
+              </button>
+            </div>
+          </div>
+          <div class="cat-card-back">
+            <div class="cat-back-header cat-img-3">
+              <span class="cat-badge">Presentación</span>
+              <time class="cat-date">Septiembre 2022 · Cali</time>
+            </div>
+            <div class="cat-back-body">
+              <h2 class="cat-back-title">Taller de escritura afro — Casa de la Cultura del Pacífico</h2>
+              <p class="cat-back-text">
+                Durante tres días en la Casa de la Cultura del Pacífico en Cali, Yesenia Escobar facilitó un taller intensivo de escritura creativa dirigido a jóvenes entre 15 y 30 años de comunidades afro del suroccidente colombiano.<br><br>
+                El taller, titulado "La palabra que hereda el río", exploró la relación entre la tradición oral del Pacífico y las nuevas formas de escritura literaria. Los participantes trabajaron con canciones de cuna, coplas y relatos de sus propias familias como materia prima para construir poemas y microcuentos.<br><br>
+                "Cada uno de ustedes lleva una biblioteca completa en la memoria de su abuela. Mi trabajo es ayudarles a encontrar la puerta para entrar en ella", les dijo Escobar al inicio del taller.<br><br>
+                El proceso culminó con una publicación colectiva titulada "Bocas del río", una antología de textos creados durante el taller, que fue distribuida de forma gratuita en bibliotecas comunitarias de los municipios del Pacífico colombiano.
+              </p>
+              <button class="cat-flip-back-btn" onclick="this.closest('.cat-card-wrapper').classList.remove('flipped')">← Volver</button>
+            </div>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </main>
+
+  <footer>
+    <div>
+      <div class="footer-name">Yesenia Escobar</div>
+      <div class="footer-copy" style="margin-top:0.4rem;">© 2026 · Escritora · Poeta · Abogada</div>
+    </div>
+    <ul class="footer-links">
+      <li><a href="index.html#sobre">Sobre mí</a></li>
+      <li><a href="index.html#libros">Libros</a></li>
+      <li><a href="index.html#publicaciones">Publicaciones</a></li>
+      <li><a href="index.html#contacto">Contacto</a></li>
+    </ul>
+  </footer>
+
+  <script src="./js/appElements.js" defer></script>
+</body>
+</html>

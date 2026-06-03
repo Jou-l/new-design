@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Eventos — Yesenia Escobar</title>
+  <meta name="description" content="Eventos y congresos con la participación de Yesenia Escobar, escritora, poeta y abogada colombiana.">
+  <link rel="icon" type="image/png" href="./assets/icons/mariposa.png">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./css/styles.css">
+  <link rel="stylesheet" href="./css/category.css">
+</head>
+<body>
+
+  <nav id="navbar">
+    <a href="index.html" class="nav-logo">Yesenia Escobar</a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html#sobre">Sobre mí</a></li>
+      <li><a href="index.html#libros">Libros</a></li>
+      <li><a href="index.html#publicaciones">Publicaciones</a></li>
+      <li><a href="index.html#contacto">Contacto</a></li>
+    </ul>
+    <div class="hamburger" id="hamburger" onclick="toggleMenu()" aria-label="Menú">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <header class="cat-header cat-header--terra">
+    <div class="cat-header-bg">🌍</div>
+    <div class="cat-header-content">
+      <a href="index.html#publicaciones" class="cat-back">← Publicaciones & Apariciones</a>
+      <span class="cat-tag">Congresos & encuentros</span>
+      <h1 class="cat-title">Even<em>tos</em></h1>
+      <p class="cat-subtitle">Congresos internacionales, encuentros literarios y ponencias sobre literatura afrolatinoamericana, derecho y cultura.</p>
+    </div>
+  </header>
+
+  <main class="cat-main">
+    <div class="cat-grid">
+
+      <!-- CARD 1 -->
+      <article class="cat-card-wrapper fade-in">
+        <div class="cat-card-inner">
+          <div class="cat-card-front">
+            <div class="cat-card-img cat-img-1">
+              <span class="cat-card-emoji">🌍</span>
+              <span class="cat-badge">Evento</span>
+            </div>
+            <div class="cat-card-body">
+              <time class="cat-date">Octubre 2023</time>
+              <h2 class="cat-card-title">Congreso Internacional de Literatura Afrolatinoamericana — Lima, Perú</h2>
+              <p class="cat-card-desc">Ponencia magistral sobre memoria, territorio y narrativa afro en el siglo XXI.</p>
+              <div class="cat-card-meta">
+                <span class="cat-source">PUCP · Lima, Perú</span>
+              </div>
+              <button class="cat-flip-btn" onclick="this.closest('.cat-card-wrapper').classList.add('flipped')">
+                Leer más <span class="flip-icon">→</span>
+              </button>
+            </div>
+          </div>
+          <div class="cat-card-back">
+            <div class="cat-back-header cat-img-1">
+              <span class="cat-badge">Evento</span>
+              <time class="cat-date">Octubre 2023 · Lima, Perú</time>
+            </div>
+            <div class="cat-back-body">
+              <h2 class="cat-back-title">Congreso Internacional de Literatura Afrolatinoamericana — Lima, Perú</h2>
+              <p class="cat-back-text">
+                La Pontificia Universidad Católica del Perú fue la sede del Congreso Internacional de Literatura Afrolatinoamericana 2023, y Yesenia Escobar fue invitada como ponente magistral ante investigadores y escritores de catorce países.<br><br>
+                Su ponencia, titulada "Memorias del río: territorio, cuerpo y palabra en la narrativa afro del siglo XXI", propuso una revisión crítica de los estudios afrolatinoamericanos desde una perspectiva que integra el análisis literario con el derecho internacional de los pueblos.<br><br>
+                "La diáspora africana en América no fue solo un desplazamiento de cuerpos. Fue el desplazamiento de lenguas, de sistemas de conocimiento, de mapas del mundo. Y la literatura afrolatinoamericana es el intento más valiente de reconstruir esos mapas", afirmó Escobar ante el auditorio.<br><br>
+                La ponencia fue seleccionada para publicarse en las memorias del congreso, editadas por el Fondo de Cultura Económica de Perú, y está disponible para descarga en el repositorio académico de la PUCP.
+              </p>
+              <button class="cat-flip-back-btn" onclick="this.closest('.cat-card-wrapper').classList.remove('flipped')">← Volver</button>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- CARD 2 -->
+      <article class="cat-card-wrapper fade-in">
+        <div class="cat-card-inner">
+          <div class="cat-card-front">
+            <div class="cat-card-img cat-img-2">
+              <span class="cat-card-emoji">🏛️</span>
+              <span class="cat-badge">Evento</span>
+            </div>
+            <div class="cat-card-body">
+              <time class="cat-date">Abril 2023</time>
+              <h2 class="cat-card-title">Foro Nacional de Derechos Étnicos — Ministerio de Justicia</h2>
+              <p class="cat-card-desc">Participación como panelista en el foro sobre derechos de comunidades afrocolombianas organizado por el Ministerio de Justicia.</p>
+              <div class="cat-card-meta">
+                <span class="cat-source">Ministerio de Justicia · Bogotá</span>
+              </div>
+              <button class="cat-flip-btn" onclick="this.closest('.cat-card-wrapper').classList.add('flipped')">
+                Leer más <span class="flip-icon">→</span>
+              </button>
+            </div>
+          </div>
+          <div class="cat-card-back">
+            <div class="cat-back-header cat-img-2">
+              <span class="cat-badge">Evento</span>
+              <time class="cat-date">Abril 2023 · Bogotá</time>
+            </div>
+            <div class="cat-back-body">
+              <h2 class="cat-back-title">Foro Nacional de Derechos Étnicos — Ministerio de Justicia</h2>
+              <p class="cat-back-text">
+                El Ministerio de Justicia de Colombia convocó el Foro Nacional de Derechos Étnicos con el objetivo de evaluar el estado actual de la implementación de la Ley 70 de 1993 y construir propuestas de política pública con las comunidades afrocolombianas, raizales y palenqueras.<br><br>
+                Yesenia Escobar participó como panelista en la mesa sobre "Cultura, identidad y acceso a la justicia", donde presentó un análisis de las barreras jurídicas y simbólicas que enfrentan las comunidades negras al momento de exigir sus derechos ante el Estado colombiano.<br><br>
+                "El derecho no sirve si no llega al río. Y el río no lo conoce ningún funcionario de Bogotá que nunca ha estado en una comunidad negra. Por eso necesitamos operadores de justicia que hablen el idioma del territorio", planteó con contundencia.<br><br>
+                Sus propuestas fueron incluidas en el documento de recomendaciones del foro, que fue presentado ante la Comisión de Derechos Humanos del Congreso en junio de 2023.
+              </p>
+              <button class="cat-flip-back-btn" onclick="this.closest('.cat-card-wrapper').classList.remove('flipped')">← Volver</button>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- CARD 3 -->
+      <article class="cat-card-wrapper fade-in">
+        <div class="cat-card-inner">
+          <div class="cat-card-front">
+            <div class="cat-card-img cat-img-3">
+              <span class="cat-card-emoji">🤝</span>
+              <span class="cat-badge">Evento</span>
+            </div>
+            <div class="cat-card-body">
+              <time class="cat-date">Noviembre 2022</time>
+              <h2 class="cat-card-title">Encuentro de Escritoras Negras de América Latina — Cali</h2>
+              <p class="cat-card-desc">Coordinadora del encuentro que reunió a escritoras afrolatinoamericanas de 8 países, con antología colectiva.</p>
+              <div class="cat-card-meta">
+                <span class="cat-source">Universidad del Valle · Cali, Colombia</span>
+              </div>
+              <button class="cat-flip-btn" onclick="this.closest('.cat-card-wrapper').classList.add('flipped')">
+                Leer más <span class="flip-icon">→</span>
+              </button>
+            </div>
+          </div>
+          <div class="cat-card-back">
+            <div class="cat-back-header cat-img-3">
+              <span class="cat-badge">Evento</span>
+              <time class="cat-date">Noviembre 2022 · Cali</time>
+            </div>
+            <div class="cat-back-body">
+              <h2 class="cat-back-title">Encuentro de Escritoras Negras de América Latina — Cali</h2>
+              <p class="cat-back-text">
+                Durante cuatro días en la Universidad del Valle en Cali, el Encuentro de Escritoras Negras de América Latina reunió a treinta y dos escritoras de Colombia, Ecuador, Perú, Venezuela, Brasil, Cuba, Panamá y Costa Rica.<br><br>
+                El evento, coordinado íntegramente por Yesenia Escobar, incluyó talleres de escritura, lecturas públicas, mesas de debate teórico y un mercado editorial dedicado exclusivamente a publicaciones de autoría afro.<br><br>
+                "Necesitábamos un espacio que no nos pidiera justificar nuestra existencia. Un lugar donde llegáramos siendo escritoras y nos fuéramos siendo más escritoras. Eso fue este encuentro", resumió Escobar en la clausura del evento.<br><br>
+                El trabajo colectivo de los cuatro días resultó en la antología "Diáspora en flor: poesía de mujeres negras de América Latina", publicada por la Editorial Universidad del Valle y distribuida en doce países. La antología incluyó textos inéditos de veinte de las participantes y fue presentada en la Feria del Libro de Bogotá en 2023.
+              </p>
+              <button class="cat-flip-back-btn" onclick="this.closest('.cat-card-wrapper').classList.remove('flipped')">← Volver</button>
+            </div>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </main>
+
+  <footer>
+    <div>
+      <div class="footer-name">Yesenia Escobar</div>
+      <div class="footer-copy" style="margin-top:0.4rem;">© 2026 · Escritora · Poeta · Abogada</div>
+    </div>
+    <ul class="footer-links">
+      <li><a href="index.html#sobre">Sobre mí</a></li>
+      <li><a href="index.html#libros">Libros</a></li>
+      <li><a href="index.html#publicaciones">Publicaciones</a></li>
+      <li><a href="index.html#contacto">Contacto</a></li>
+    </ul>
+  </footer>
+
+  <script src="./js/appElements.js" defer></script>
+</body>
+</html>
